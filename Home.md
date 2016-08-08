@@ -14,7 +14,7 @@ Each step of the tutorial will have the git command that you need to see the cod
 
 ## What I am building
 
-I am going to start with an html version of am employee C.V. manager app designed to showcase a 
+I am going to start with an html version of an employee C.V. manager app designed to showcase a 
 software service companies employees' skills, describing the projects they have been involved in and the technologies they
 are experts in as individuals.
 
